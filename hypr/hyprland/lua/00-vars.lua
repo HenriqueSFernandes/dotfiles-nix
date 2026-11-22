@@ -5,7 +5,7 @@ local M = {}
 
 M.mod = "SUPER"
 M.terminal = "ghostty"
-M.menu = "rofi -show drun"
+M.menu = "rofi -show drun -modi drun"
 M.fileManager = "thunar"
 M.browser = "zen-beta"
 

@@ -11,8 +11,8 @@ hl.bind(vars.mod .. " + E",      hl.dsp.exec_cmd(vars.fileManager))
 hl.bind(vars.mod .. " + V",      hl.dsp.window.float({ action = "toggle" }))
 hl.bind(vars.mod .. " + R",      hl.dsp.exec_cmd(vars.menu))
 hl.bind(vars.mod .. " + B",      hl.dsp.exec_cmd(vars.browser))
-hl.bind(vars.mod .. " + W",      hl.dsp.exec_cmd("rofi -show window"))
-hl.bind(vars.mod .. " + SHIFT + V", hl.dsp.exec_cmd("rofi -show cliphist"))
+hl.bind(vars.mod .. " + W",      hl.dsp.exec_cmd("rofi -show window -modi window"))
+hl.bind(vars.mod .. " + SHIFT + V", hl.dsp.exec_cmd("rofi -show cliphist -modi cliphist:clip-history"))
 hl.bind(vars.mod .. " + N",      hl.dsp.layout("togglesplit"))
 
 -- Move focus with mod + hjkl
