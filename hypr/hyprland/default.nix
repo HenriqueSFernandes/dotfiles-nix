@@ -7,7 +7,6 @@ in
 {
   imports = [
     ./monitor.nix
-    ./binds.nix
   ];
 
   wayland.windowManager.hyprland = {

@@ -48,6 +48,6 @@ in
     };
   };
 
-  # home.file."${config.programs.pi-coding-agent.configDir}/themes/catppuccin-mocha.json".source =
-  #   ./pi-catppuccin-mocha.json;
+  # Theme comes from the "git:github.com/otahontas/pi-coding-agent-catppuccin"
+  # package above; no local theme file needed.
 }
