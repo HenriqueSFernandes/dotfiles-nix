@@ -1,52 +1,34 @@
-{ ... }:
+{ dotfiles, ... }:
+let
+  inherit (dotfiles) flavor accent;
+
+  # Every program below is declaratively themed the same way: enable + flavor.
+  themed = dotfiles.catppuccinFor;
+in
 {
   catppuccin = {
-
     enable = true;
     autoEnable = false;
-    accent = "blue";
+    inherit accent;
 
-    fish.enable = true;
-    fish.flavor = "mocha";
+    bat = themed "bat";
+    btop = themed "btop";
+    element-desktop = themed "element-desktop";
+    eza = themed "eza";
+    fish = themed "fish";
+    fzf = themed "fzf";
+    ghostty = themed "ghostty";
+    hyprlock = themed "hyprlock";
+    k9s = themed "k9s";
+    lazygit = themed "lazygit";
+    vesktop = themed "vesktop";
+    yazi = themed "yazi";
+    zellij = themed "zellij";
 
-    ghostty.enable = true;
-    ghostty.flavor = "mocha";
-
-    btop.enable = true;
-    btop.flavor = "mocha";
-
-    fzf.enable = true;
-    fzf.flavor = "mocha";
-
-    eza.enable = true;
-    eza.flavor = "mocha";
-
-    yazi.enable = true;
-    yazi.flavor = "mocha";
-
-    zellij.enable = true;
-    zellij.flavor = "mocha";
-
-    bat.enable = true;
-    bat.flavor = "mocha";
-
-    k9s.enable = true;
-    k9s.flavor = "mocha";
-
-    cursors.enable = true;
-    cursors.accent = "dark";
-    cursors.flavor = "mocha";
-
-    hyprlock.enable = true;
-    hyprlock.flavor = "mocha";
-
-    vesktop.enable = true;
-    vesktop.flavor = "mocha";
-
-    lazygit.enable = true;
-    lazygit.flavor = "mocha";
-
-    element-desktop.enable = true;
-    element-desktop.flavor = "mocha";
+    cursors = {
+      enable = true;
+      inherit flavor;
+      accent = "dark";
+    };
   };
 }

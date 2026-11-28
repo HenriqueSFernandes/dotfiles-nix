@@ -1,10 +1,10 @@
-{ pkgs, ... }:
+{ pkgs, dotfiles, ... }:
 {
   programs = {
 
     nh = {
       enable = true;
-      flake = "/home/ricky/dotfiles";
+      flake = dotfiles.path;
     };
 
     git = {

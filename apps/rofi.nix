@@ -1,4 +1,4 @@
-{ config, lib, pkgs, ... }:
+{ config, lib, pkgs, dotfiles, ... }:
 let
   hm-search = pkgs.writeShellScriptBin "hm-search" ''
     if [ -z "$1" ]; then
@@ -79,9 +79,7 @@ in
     theme =
       let
         inherit (config.lib.formats.rasi) mkLiteral;
-        flavor = "mocha";
-        accent = "blue";
-        colors = (lib.importJSON "${pkgs.catppuccin}/palette/palette.json").${flavor}.colors;
+        colors = (lib.importJSON "${pkgs.catppuccin}/palette/palette.json").${dotfiles.flavor}.colors;
       in
       {
         "*" = {

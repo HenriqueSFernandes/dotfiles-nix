@@ -1,6 +1,7 @@
 { config
 , pkgs
 , inputs
+, dotfiles
 , ...
 }:
 
@@ -20,15 +21,18 @@
   };
 
   home = {
-    username = "ricky";
-    homeDirectory = "/home/ricky";
+    username = dotfiles.username;
+    homeDirectory = dotfiles.homeDirectory;
 
     stateVersion = "25.11";
     pointerCursor.enable = true;
 
     file = {
+      # Vendored third-party agent skills. Kept at this path because the agent
+      # harness discovers it there; symlinked out of the store so it can be
+      # edited without a rebuild.
       ".agents/skills".source =
-        config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/dotfiles/.agents/skills";
+        config.lib.file.mkOutOfStoreSymlink "${dotfiles.path}/.agents/skills";
     };
 
     sessionVariables = {

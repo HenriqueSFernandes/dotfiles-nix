@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, dotfiles, ... }:
 
 {
   programs.fish = {
@@ -14,8 +14,8 @@
       # lock = "$HOME/.config/hypr/start-custom-lock.sh";
       oldcat = "cat";
       cat = "bat";
-      nix-switch = "sudo nixos-rebuild switch --flake ~/dotfiles#ricky-laptop";
-      nix-conf = "cd ~/dotfiles && nvim";
+      nix-switch = "sudo nixos-rebuild switch --flake ${dotfiles.path}#${dotfiles.hostname}";
+      nix-conf = "cd ${dotfiles.path} && nvim";
       ls = "eza";
       nix-clean = "sudo nix-collect-garbage -d";
       disc = "concord";

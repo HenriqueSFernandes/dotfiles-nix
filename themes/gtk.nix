@@ -1,21 +1,23 @@
-{ pkgs, config, ... }:
+{ pkgs, config, dotfiles, ... }:
+let
+  inherit (dotfiles) flavor accent;
+in
 {
   gtk = {
     enable = true;
     theme = {
-      name = "catppuccin-mocha-blue-standard";
+      name = "catppuccin-${flavor}-${accent}-standard";
       package = pkgs.catppuccin-gtk.override {
-        accents = [ "blue" ];
+        accents = [ accent ];
         size = "standard";
-        variant = "mocha";
+        variant = flavor;
       };
     };
 
     iconTheme = {
       name = "Papirus-Dark";
       package = pkgs.catppuccin-papirus-folders.override {
-        flavor = "mocha";
-        accent = "blue";
+        inherit flavor accent;
       };
     };
 

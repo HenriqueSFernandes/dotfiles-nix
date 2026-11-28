@@ -28,16 +28,18 @@
   outputs = inputs@{ nixpkgs, home-manager, catppuccin, silentSDDM, sops-nix, pi, ... }:
     let
       system = "x86_64-linux";
+      dotfiles = import ./lib;
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfree = true;
       };
     in
     {
+      lib = dotfiles;
       nixosConfigurations = {
         "ricky-laptop" = nixpkgs.lib.nixosSystem {
           inherit system;
-          specialArgs = { inherit inputs; };
+          specialArgs = { inherit inputs dotfiles; };
           modules = [
             ./system/hardware-laptop.nix
             ./system/configuration.nix
@@ -47,7 +49,7 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
-              home-manager.extraSpecialArgs = { inherit inputs; };
+              home-manager.extraSpecialArgs = { inherit inputs dotfiles; };
               home-manager.users.ricky = {
                 imports = [
                   ./home.nix
