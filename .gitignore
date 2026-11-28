@@ -2,3 +2,7 @@ result
 result-*
 **/__pycache__/
 .agents/skills/pptx/scripts/office/validators/__init__.py
+
+# Generated locally by tooling, not part of the config.
+.codebase-index/
+.opencode/node_modules/
