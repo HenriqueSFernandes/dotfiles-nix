@@ -41,8 +41,8 @@
           inherit system;
           specialArgs = { inherit inputs dotfiles; };
           modules = [
+            ./system
             ./system/hardware-laptop.nix
-            ./system/configuration.nix
             home-manager.nixosModules.home-manager
             silentSDDM.nixosModules.default
             sops-nix.nixosModules.sops
