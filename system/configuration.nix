@@ -255,7 +255,13 @@ in
 
     nvidiaSettings = true;
 
-    package = config.boot.kernelPackages.nvidiaPackages.stable;
+    # temporary fix
+    package = config.boot.kernelPackages.nvidiaPackages.stable.overrideAttrs (old: {
+      postFixup = (old.postFixup or "") + ''
+        patchelf --set-rpath "$out/lib:$libPath" \
+          "$bin/lib/xorg/modules/drivers/nvidia_drv.so"
+      '';
+    });
 
     prime = {
       offload = {
