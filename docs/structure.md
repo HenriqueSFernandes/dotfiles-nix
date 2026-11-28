@@ -32,7 +32,7 @@ lib/default.nix               username, homeDirectory, hostname, path, flavor, a
 │   ├── core/                 identity, session env, out-of-store links
 │   ├── system/               OS services shared by all hosts
 │   │   ├── audio.nix  bluetooth.nix  display.nix  hardware.nix
-│   │   ├── locale.nix network.nix*  nix.nix  packages.nix
+│   │   ├── locale.nix  nix.nix  packages.nix
 │   │   └── printing.nix  secrets.nix  users.nix  virtualisation.nix
 │   ├── shell/                fish, starship, cli tools
 │   ├── desktop/              the Wayland session

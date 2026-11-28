@@ -13,7 +13,7 @@
 
   nixpkgs.overlays = [
     (final: prev: {
-      zotero = inputs.nixpkgs-zotero.legacyPackages.${prev.system}.zotero;
+      zotero = inputs.nixpkgs-zotero.legacyPackages.${prev.stdenv.hostPlatform.system}.zotero;
     })
   ] ++ import ../../overlays;
 }
