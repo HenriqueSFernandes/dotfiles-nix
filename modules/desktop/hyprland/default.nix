@@ -7,6 +7,7 @@ in
 {
   imports = [
     ./monitor.nix
+    ./wallpaper.nix
   ];
 
   wayland.windowManager.hyprland = {
@@ -103,18 +104,7 @@ in
     extraLuaFiles = {
       "00-vars" = ./lua/00-vars.lua;
       "10-animations" = ./lua/10-animations.lua;
-      "20-autostart" = {
-        content = ''
-          -- Autostart.
-          -- See https://wiki.hypr.land/Configuring/Basics/Autostart/
-
-          hl.on("hyprland.start", function()
-            hl.exec_cmd("swww-daemon")
-            hl.exec_cmd("swww img ${../../../assets/wallpapers/cat_pacman.png} --transition-type simple")
-            hl.exec_cmd("wl-paste --watch cliphist store")
-          end)
-        '';
-      };
+      "20-autostart" = ./lua/20-autostart.lua;
       "25-rules" = ./lua/25-rules.lua;
       "30-binds" = ./lua/30-binds.lua;
     };

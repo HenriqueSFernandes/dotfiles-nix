@@ -1,46 +1,9 @@
-{ pkgs, inputs, ... }:
+# Packages that exist only to serve apps with no declarative config.
+{ ... }:
 {
-  home.packages = with pkgs; [
-    inputs.nix-t3code.packages.${pkgs.stdenv.hostPlatform.system}.t3code
-    brightnessctl
-    opencode
-    opencode-desktop
-    concord-tui
-    protege-distribution
-    arduino-ide
-    thunderbird
-    freecad
-    zotero
-    spotifast
-    zapfast
-    zulip
-    sshfs
-    file-roller
-    seahorse
-    zathura
-    p7zip
-    cliphist
-    cloudflared
-    deno
-    deploy-rs
-    fladder
-    uv
-    google-chrome
-    hunspell
-    hunspellDicts.en_US
-    hunspellDicts.pt_PT
-    hyprpicker
-    jetbrains.datagrip
-    jq
-    libnotify
-    libreoffice-qt
-    openvpn
-    rquickshare
-    solaar
-    sops
-    tldr
-    wl-clipboard
-    wrangler
-    xdg-utils
+  imports = [
+    ./cli.nix
+    ./dev.nix
+    ./gui.nix
   ];
 }

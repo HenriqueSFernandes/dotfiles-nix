@@ -1,19 +1,7 @@
+# One space per container.
 { config, ... }:
 {
   programs.zen-browser.profiles.${config.home.username} = {
-    containersForce = true;
-    containers = {
-      Personal = {
-        color = "green";
-        icon = "fingerprint";
-        id = 1;
-      };
-      FEUP = {
-        color = "orange";
-        icon = "briefcase";
-        id = 2;
-      };
-    };
     spacesForce = true;
     spaces =
       let

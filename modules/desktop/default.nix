@@ -6,8 +6,10 @@
     ./launcher
     ./mime.nix
     ./panel.nix
+    ./utilities.nix
   ];
 
-  services.hyprsunset.enable = true;
   programs.hyprshot.enable = true;
+  services.awww.enable = true;
+  services.hyprsunset.enable = true;
 }

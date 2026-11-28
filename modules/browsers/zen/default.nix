@@ -4,6 +4,7 @@
     inputs.zen-browser.homeModules.beta
     ./shortcuts.nix
     ./search-alias.nix
+    ./containers.nix
     ./spaces.nix
     ./pins.nix
   ];

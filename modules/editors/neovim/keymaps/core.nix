@@ -1,3 +1,4 @@
+# Movement, editing, and scrolling basics.
 { ... }:
 {
   # <C-h/j/k/l> move between nvim splits; at a split edge, cross into the
@@ -26,12 +27,6 @@
   '';
 
   programs.nixvim.keymaps = [
-    {
-      mode = [ "n" ];
-      key = "<leader>m";
-      action = ":PeekOpen<cr>";
-      options.desc = "Open markdown preview";
-    }
     {
       mode = [ "i" "n" ];
       key = "<S-CR>";
@@ -67,42 +62,6 @@
         silent = true;
         desc = "Append semicolon and stay";
       };
-    }
-    {
-      mode = [ "n" ];
-      key = "<leader>o";
-      action = "<cmd>AerialToggle right<cr>";
-      options.desc = "Toggle Outline";
-    }
-    {
-      mode = [ "n" ];
-      key = "<leader>gb";
-      action = "<cmd>Gitsigns toggle_current_line_blame<cr>";
-      options.desc = "Toggle Line Blame";
-    }
-    {
-      mode = [ "n" ];
-      key = "<leader>gg";
-      action = "<cmd>LazyGit<cr>";
-      options.desc = "Open LazyGit";
-    }
-    {
-      mode = [ "n" "v" ];
-      key = "<Tab>";
-      action = "<cmd>BufferLineCycleNext<cr>";
-      options.desc = "Next Buffer";
-    }
-    {
-      mode = [ "n" "v" ];
-      key = "<S-Tab>";
-      action = "<cmd>BufferLineCyclePrev<cr>";
-      options.desc = "Previous Buffer";
-    }
-    {
-      mode = [ "n" "v" ];
-      key = "<leader>w";
-      action = "<cmd>bd<cr>";
-      options.desc = "Close Buffer";
     }
     {
       mode = "n";
@@ -154,24 +113,6 @@
     }
     {
       mode = "n";
-      key = "<leader>e";
-      action = ":Neotree filesystem reveal left toggle<CR>";
-      options.desc = "Toggle file explorer";
-    }
-    {
-      mode = "n";
-      key = "<leader>n";
-      action = "<cmd>nohls<cr>";
-      options.desc = "Hide search results";
-    }
-    {
-      mode = "n";
-      key = "<leader>h";
-      action = "<cmd>InlayHints<cr>";
-      options.desc = "Toggle LSP inlay hints";
-    }
-    {
-      mode = "n";
       key = "<C-d>";
       action = "Lzz";
       options.desc = "Scroll down and center";
@@ -181,15 +122,6 @@
       key = "<C-u>";
       action = "Hzz";
       options.desc = "Scroll up and center";
-    }
-    {
-      mode = "n";
-      key = "<M-F>";
-      action = "<cmd>lua require('conform').format({ lsp_fallback = true, async = false, timeout_ms = 500 })<cr>";
-      options = {
-        desc = "Format buffer";
-        silent = true;
-      };
     }
   ];
 }

@@ -16,6 +16,12 @@ let
 	};
 in
 {
+  # Used by the compress and sshfs plugins.
+  home.packages = with pkgs; [
+    p7zip
+    sshfs
+  ];
+
   programs.yazi = {
     enable = true;
     enableFishIntegration = true;

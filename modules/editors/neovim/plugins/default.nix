@@ -2,10 +2,13 @@
 {
   imports = [
     ./barbecue.nix
+    ./blink-cmp.nix
     ./bufferline.nix
+    ./conform.nix
     ./copilot.nix
     ./flash.nix
     ./lsp.nix
+    ./lsp-packages.nix
     ./mini.nix
     ./spectre.nix
     ./telescope.nix

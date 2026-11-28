@@ -1,8 +1,8 @@
 { inputs, ... }:
 {
   imports = [
+    ./keymaps
     ./options.nix
-    ./keymaps.nix
     ./plugins
     inputs.nixvim.homeModules.nixvim
   ];
