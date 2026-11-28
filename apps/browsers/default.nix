@@ -1,4 +1,0 @@
-{ ... }:
-{
-  imports = [ ./zen-browser ];
-}

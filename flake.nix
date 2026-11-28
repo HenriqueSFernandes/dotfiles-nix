@@ -25,40 +25,17 @@
     pi.url = "github:lukasl-dev/pi.nix";
   };
 
-  outputs = inputs@{ nixpkgs, home-manager, catppuccin, silentSDDM, sops-nix, pi, ... }:
-    let
-      system = "x86_64-linux";
-      dotfiles = import ./lib;
-      pkgs = import nixpkgs {
-        inherit system;
-        config.allowUnfree = true;
-      };
-    in
+  outputs = inputs@{ nixpkgs, ... }:
     {
-      lib = dotfiles;
+      # Repo-wide constants (user, theme, paths): see lib/default.nix.
+      lib = import ./lib;
+
       nixosConfigurations = {
+        # Each host owns its hardware/boot/driver config and imports the
+        # shared modules. See hosts/<host>/default.nix.
         "ricky-laptop" = nixpkgs.lib.nixosSystem {
-          inherit system;
-          specialArgs = { inherit inputs dotfiles; };
-          modules = [
-            ./system
-            ./system/hardware-laptop.nix
-            home-manager.nixosModules.home-manager
-            silentSDDM.nixosModules.default
-            sops-nix.nixosModules.sops
-            {
-              home-manager.useGlobalPkgs = true;
-              home-manager.useUserPackages = true;
-              home-manager.extraSpecialArgs = { inherit inputs dotfiles; };
-              home-manager.users.ricky = {
-                imports = [
-                  ./home.nix
-                  catppuccin.homeModules.catppuccin
-                  pi.homeModules.default
-                ];
-              };
-            }
-          ];
+          specialArgs = { inherit inputs; dotfiles = import ./lib; };
+          modules = [ ./hosts/ricky-laptop ];
         };
       };
     };
