@@ -18,6 +18,7 @@
       nix-conf = "cd ~/dotfiles && nvim";
       ls = "eza";
       nix-clean = "sudo nix-collect-garbage -d";
+      disc = "concord";
 
     };
 

@@ -1,12 +1,15 @@
 { pkgs, inputs, ... }:
 {
   home.packages = with pkgs; [
+    inputs.nix-t3code.packages.${pkgs.stdenv.hostPlatform.system}.t3code
     brightnessctl
+    opencode
+    opencode-desktop
+    concord-tui
     protege-distribution
     arduino-ide
     thunderbird
     freecad
-    t3code
     zotero
     spotifast
     zapfast
@@ -21,6 +24,7 @@
     deno
     deploy-rs
     fladder
+    uv
     google-chrome
     hunspell
     hunspellDicts.en_US
