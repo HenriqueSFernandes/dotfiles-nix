@@ -23,6 +23,11 @@
       url = "github:0xc000022070/zen-browser-flake";
     };
     pi.url = "github:lukasl-dev/pi.nix";
+    # Upstream flake for the Zotero MCP server + zotero-cli. Not in nixpkgs
+    # (needs pyzotero >= 1.14 and a Rust-built pdf-inspector); this flake is
+    # how upstream ships that. Kept on its own nixpkgs so its fastmcp pin is
+    # the one it was built against. See modules/agents/zotero-mcp.nix.
+    zotero-mcp.url = "github:54yyyu/zotero-mcp";
   };
 
   outputs = inputs@{ nixpkgs, ... }:

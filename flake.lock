@@ -395,6 +395,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_7": {
+      "locked": {
+        "lastModified": 1792502884,
+        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixvim": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -474,7 +490,8 @@
         "pi": "pi",
         "silentSDDM": "silentSDDM",
         "sops-nix": "sops-nix",
-        "zen-browser": "zen-browser"
+        "zen-browser": "zen-browser",
+        "zotero-mcp": "zotero-mcp"
       }
     },
     "silentSDDM": {
@@ -659,6 +676,24 @@
       "original": {
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
+        "type": "github"
+      }
+    },
+    "zotero-mcp": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_7"
+      },
+      "locked": {
+        "lastModified": 1795541280,
+        "narHash": "sha256-oCBNGUP9El7rnhS7aexDnANMPvL5yTYaqus4Yon9JVE=",
+        "owner": "54yyyu",
+        "repo": "zotero-mcp",
+        "rev": "0e6ff62d7383a999bf918c765494c8228bff385d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "54yyyu",
+        "repo": "zotero-mcp",
         "type": "github"
       }
     }

@@ -38,7 +38,8 @@ lib/default.nix               username, homeDirectory, hostname, path, flavor, a
 │   ├── desktop/              the Wayland session
 │   │   ├── hyprland/         default.nix, monitors.nix, wallpaper.nix, lua/NN-*.lua
 │   │   ├── hyprlock.nix  panel.nix  mime.nix  utilities.nix
-│   │   └── launcher/         rofi: default.nix, theme.nix, scripts/<helper>.nix
+│   │   ├── launcher/         rofi: default.nix, theme.nix, scripts/<helper>.nix
+│   │   └── phonebox/         phone agent: default.nix, package.nix, deps.json
 │   ├── editors/              neovim/{options,keymaps,plugins}, zed, obsidian
 │   ├── terminals/            ghostty
 │   ├── tools/                yazi, zellij, btop/k9s/lazygit/lazydocker

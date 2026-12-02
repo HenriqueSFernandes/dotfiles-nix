@@ -4,6 +4,7 @@
   imports = [
     ./herdr.nix
     ./pi
+    ./zotero-mcp.nix
   ];
 
   home.packages = [

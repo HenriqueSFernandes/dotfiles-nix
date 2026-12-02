@@ -6,6 +6,7 @@
     ./launcher
     ./mime.nix
     ./panel.nix
+    ./phonebox
     ./utilities.nix
   ];
 

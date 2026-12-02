@@ -11,6 +11,11 @@
       "figma-api-key" = {
         owner = dotfiles.username;
       };
+      # Bearer token for the tailnet-bound zotero-mcp server; the remote
+      # assistant needs the same value. See modules/agents/zotero-mcp.nix.
+      "zotero-mcp-token" = {
+        owner = dotfiles.username;
+      };
     };
   };
 
