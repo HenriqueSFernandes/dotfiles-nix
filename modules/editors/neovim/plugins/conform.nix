@@ -16,6 +16,7 @@
       nix = [ "nixpkgs_fmt" ];
       c = [ "clang-format" ];
       cpp = [ "clang-format" ];
+      kotlin = [ "ktlint" ];
       json = [ "biome" ];
       jsonc = [ "biome" ];
       "*" = [ "codespell" ];

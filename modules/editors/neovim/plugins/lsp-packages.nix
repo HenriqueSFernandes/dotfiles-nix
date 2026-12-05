@@ -15,6 +15,9 @@
       nixpkgs-fmt
       codespell
       clang-tools
+      # Wear OS / Kotlin
+      kotlin-language-server
+      ktlint
       biome
       # rustfmt
       vscode-langservers-extracted

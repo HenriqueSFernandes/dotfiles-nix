@@ -12,6 +12,11 @@
       FEUP = {
         color = "orange";
         icon = "briefcase";
+        id = 3;
+      };
+      NI = {
+        color = "red";
+        icon = "briefcase";
         id = 2;
       };
     };

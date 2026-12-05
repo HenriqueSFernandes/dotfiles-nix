@@ -22,13 +22,25 @@
         };
         "FEUP" = {
           id = "c6de089c-410d-4206-961d-ab11f988d40d";
-          position = 2;
+          position = 3;
           container = containers.FEUP.id;
           theme.colors = [
             {
               red = 250;
               green = 179;
               blue = 135;
+            }
+          ];
+        };
+        "NI" = {
+          id = "c6de089c-410d-4206-961d-ab11f988d40e";
+          position = 2;
+          container = containers.NI.id;
+          theme.colors = [
+            {
+              red = 179;
+              green = 54;
+              blue = 54;
             }
           ];
         };
