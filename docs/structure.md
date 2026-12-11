@@ -42,7 +42,7 @@ lib/default.nix               username, homeDirectory, hostname, path, flavor, a
 │   │   └── phonebox/         phone agent: default.nix, package.nix, deps.json
 │   ├── editors/              neovim/{options,keymaps,plugins}, zed, obsidian
 │   ├── terminals/            ghostty
-│   ├── tools/                yazi, zellij, btop/k9s/lazygit/lazydocker
+│   ├── tools/                yazi, zellij, btop/k9s/lazygit/lazydocker, esphome
 │   ├── agents/               pi, herdr, t3code, opencode
 │   ├── browsers/             zen/{default,containers,spaces,pins,shortcuts,search-alias}
 │   ├── apps/                 communication, sync

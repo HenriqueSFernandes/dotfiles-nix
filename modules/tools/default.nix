@@ -1,7 +1,8 @@
-# Terminal user interface tools.
+# Terminal and device tools.
 { ... }:
 {
   imports = [
+    ./esphome.nix
     ./yazi
     ./zellij.nix
   ];

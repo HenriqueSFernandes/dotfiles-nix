@@ -9,6 +9,7 @@
     google-chrome
     jetbrains.datagrip
     libreoffice-qt
+    openscad
     protege-distribution
     rquickshare
     seahorse
