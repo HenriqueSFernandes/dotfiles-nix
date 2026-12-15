@@ -13,13 +13,13 @@
 
 buildDotnetModule (finalAttrs: {
   pname = "phonebox";
-  version = "0.10.14";
+  version = "0.11.1";
 
   src = fetchFromGitHub {
     owner = "ersinkoc";
     repo = "phonebox";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-q6NrBqp2uDVB7V3rq0Gdx5cNEAQ7XXYKFJBzjeJt3WM=";
+    hash = "sha256-+COIeW6v1JvFejuDrj1Ua26FhxR0YinECjVpzosvVVM=";
   };
 
   # The .csproj embeds ../..android/app/src/main/assets/www/** as resources, so

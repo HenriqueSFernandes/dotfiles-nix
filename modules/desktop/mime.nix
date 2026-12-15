@@ -1,4 +1,4 @@
-# Single owner of XDG MIME defaults: web/JSON/text to Zen, PDFs to zathura.
+# Single owner of XDG MIME defaults: web/JSON/text to Zen, PDFs to PdfCraft.
 { ... }:
 let
   zen = builtins.listToAttrs (map
@@ -28,7 +28,7 @@ in
     enable = true;
     associations.added = zen;
     defaultApplications = zen // {
-      "application/pdf" = "zathura";
+      "application/pdf" = "ai.storyteller.pdfcraft.desktop";
     };
   };
 }

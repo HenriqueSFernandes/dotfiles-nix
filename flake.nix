@@ -28,8 +28,6 @@
     # how upstream ships that. Kept on its own nixpkgs so its fastmcp pin is
     # the one it was built against. See modules/agents/zotero-mcp.nix.
     zotero-mcp.url = "github:54yyyu/zotero-mcp";
-    # Interactive TUI for launching/managing AI coding agent sessions.
-    hex.url = "github:anomalyco/hex";
   };
 
   outputs = inputs@{ nixpkgs, ... }:

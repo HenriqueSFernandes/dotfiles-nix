@@ -1,0 +1,160 @@
+<!-- T3 Code threads in PhoneBox.
+     Paste this whole file into a Custom HTML widget (phone or web settings, the
+     widget's HTML field). It reads the pushed value "t3sessions", which
+     modules/agents/t3-sessions.nix publishes every 5 seconds from the `t3` CLI:
+     one row per thread, waiting first, with the project and model.
+
+     Layout: fixed row height, so the card scrolls cleanly at small sizes.
+     Long-press a row to open the thread in T3 Code on the computer is not
+     available here (a Custom HTML card cannot start things), so the rows are
+     read-only. -->
+<style>
+  :root {
+    --bg: #11111b;
+    --fg: #cdd6f4;
+    --dim: #6c7086;
+    --line: #313244;
+    --busy: #89b4fa;
+    --wait: #f9e2af;
+    --done: #a6e3a1;
+    --fail: #f38ba8;
+    --idle: #9399b2;
+  }
+  html, body {
+    margin: 0; height: 100%; background: transparent; color: var(--fg);
+    font-family: -apple-system, system-ui, sans-serif; overflow: hidden;
+  }
+  #list { height: 100%; box-sizing: border-box; padding: 4px 2px; overflow-y: auto; }
+  .row {
+    display: flex; gap: 8px; align-items: baseline;
+    padding: 6px 4px; border-bottom: 1px solid var(--line);
+  }
+  .row:last-child { border-bottom: none; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; margin-top: 4px; }
+  .body { min-width: 0; flex: 1 1 auto; }
+  .title {
+    font-size: 13px; line-height: 1.25; font-weight: 600;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; word-break: break-word;
+  }
+  .meta { font-size: 10.5px; color: var(--dim); margin-top: 2px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .badge { font-size: 10px; text-transform: uppercase; letter-spacing: .04em; flex: 0 0 auto; }
+  .head { display: flex; justify-content: space-between; align-items: baseline;
+    padding: 0 4px 6px; font-size: 11px; color: var(--dim); }
+  .empty { padding: 12px 6px; font-size: 12px; color: var(--dim); }
+  .s-waiting .dot, .s-waiting .badge { background: var(--wait); }
+  .s-waiting .badge { background: none; color: var(--wait); }
+  .s-busy .dot { background: var(--busy); }
+  .s-busy .badge { color: var(--busy); }
+  .s-done .dot { background: var(--done); }
+  .s-done .badge { color: var(--done); }
+  .s-failed .dot { background: var(--fail); }
+  .s-failed .badge { color: var(--fail); }
+  .s-idle .dot { background: var(--idle); }
+  .s-idle .badge { color: var(--idle); }
+</style>
+<div id="head" class="head"><span>T3 Code</span><span id="summary"></span></div>
+<div id="list"><div class="empty">Waiting for the first poll…</div></div>
+<script>
+  var KEY = 't3sessions';
+  var LABELS = { waiting: 'waiting', busy: 'running', failed: 'failed', idle: 'idle', done: 'done' };
+
+  function pick(d) {
+    var item = d && ((d.items && d.items[KEY]) || d[KEY]);
+    if (!item) return null;
+    return item.data || item;
+  }
+
+  function ago(ms) {
+    if (!ms) return '';
+    var s = Math.max(0, (Date.now() - ms) / 1000);
+    if (s < 90) return 'just now';
+    if (s < 5400) return Math.round(s / 60) + ' min ago';
+    if (s < 129600) return Math.round(s / 3600) + ' h ago';
+    return Math.round(s / 86400) + ' d ago';
+  }
+
+  function render(payload) {
+    var list = document.getElementById('list');
+    var summary = document.getElementById('summary');
+    list.textContent = '';
+
+    if (!payload || !Array.isArray(payload.threads)) {
+      var idle = document.createElement('div');
+      idle.className = 'empty';
+      idle.textContent = 'No data from the agent yet.';
+      list.appendChild(idle);
+      summary.textContent = '';
+      return;
+    }
+    if (payload.offline) {
+      var off = document.createElement('div');
+      off.className = 'empty';
+      off.textContent = 'T3 Code is not running.';
+      list.appendChild(off);
+      summary.textContent = '';
+      return;
+    }
+
+    var counts = payload.counts || {};
+    var parts = [];
+    if (counts.waiting) parts.push(counts.waiting + ' waiting');
+    if (counts.busy) parts.push(counts.busy + ' running');
+    if (counts.failed) parts.push(counts.failed + ' failed');
+    summary.textContent = parts.join(' · ');
+
+    if (!payload.threads.length) {
+      var none = document.createElement('div');
+      none.className = 'empty';
+      none.textContent = 'No threads in the last day.';
+      list.appendChild(none);
+      return;
+    }
+
+    payload.threads.forEach(function (thread) {
+      var status = LABELS[thread.status] ? thread.status : 'idle';
+      var row = document.createElement('div');
+      row.className = 'row s-' + status;
+
+      var dot = document.createElement('span');
+      dot.className = 'dot';
+
+      var body = document.createElement('div');
+      body.className = 'body';
+
+      var title = document.createElement('div');
+      title.className = 'title';
+      title.textContent = thread.title || 'Untitled';
+
+      var meta = document.createElement('div');
+      meta.className = 'meta';
+      var bits = [thread.project || '', thread.model || '', ago(thread.updatedAt)].filter(Boolean);
+      meta.textContent = bits.join(' · ');
+
+      body.appendChild(title);
+      body.appendChild(meta);
+
+      var badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = LABELS[status];
+
+      row.appendChild(dot);
+      row.appendChild(body);
+      row.appendChild(badge);
+      list.appendChild(row);
+    });
+  }
+
+  if (window.phonebox && typeof window.phonebox.on === 'function') {
+    phonebox.on('push', function (data) {
+      var payload = pick(data);
+      if (!payload || payload.updatedAt === undefined) return;
+      if (!document.body.contains(document.getElementById('list'))) return;
+      render(payload);
+    });
+    try { render(pick(phonebox.data && phonebox.data.push)); } catch (e) {}
+  } else {
+    document.getElementById('list').textContent = 'This card needs the panel: window.phonebox is missing.';
+  }
+</script>

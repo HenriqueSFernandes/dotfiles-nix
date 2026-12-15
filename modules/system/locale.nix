@@ -17,6 +17,9 @@
     LC_TIME = "en_US.UTF-8";
   };
 
-  fonts.packages = [ pkgs.nerd-fonts.fira-code ];
+  fonts.packages = [
+    pkgs.nerd-fonts.fira-code
+    pkgs.nerd-fonts.jetbrains-mono
+  ];
   fonts.fontconfig.enable = true;
 }

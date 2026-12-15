@@ -2,6 +2,8 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    # AI provider quota reader that PhoneBox polls; see ./codexbar.nix.
+    (callPackage ./codexbar.nix { })
     hunspell
     hunspellDicts.en_US
     hunspellDicts.pt_PT

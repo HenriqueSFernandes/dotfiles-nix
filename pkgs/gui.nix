@@ -3,19 +3,22 @@
 {
   home.packages = with pkgs; [
     arduino-ide
+    deckcraft
     file-roller
     fladder
     freecad
     google-chrome
+    gridcraft
     jetbrains.datagrip
-    libreoffice-qt
     openscad
+    pdfcraft
     protege-distribution
     rquickshare
     seahorse
     solaar
     spotifast
     thunderbird
+    wordcraft
     zapfast
     zathura
     zotero

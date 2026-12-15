@@ -1,8 +1,28 @@
 [
   {
+    "pname": "MailKitLite",
+    "version": "4.18.1",
+    "hash": "sha256-0JtpnSFNKo/qD2MeYW0pWEjA76eN86qhCroxDtCKWK4="
+  },
+  {
+    "pname": "Microsoft.Data.Sqlite",
+    "version": "10.0.15",
+    "hash": "sha256-EN3q/t/f+idvJoZ6QAvdkpChKmZ1UUMd2xqpzJZpp5s="
+  },
+  {
+    "pname": "Microsoft.Data.Sqlite.Core",
+    "version": "10.0.15",
+    "hash": "sha256-VkeQmBIbfQ/rL+0RvsR0a5rkrhQQYB7LSpVMC4n5N8M="
+  },
+  {
     "pname": "Microsoft.Win32.SystemEvents",
     "version": "6.0.0",
     "hash": "sha256-N9EVZbl5w1VnMywGXyaVWzT9lh84iaJ3aD48hIBk1zA="
+  },
+  {
+    "pname": "MimeKitLite",
+    "version": "4.18.1",
+    "hash": "sha256-bMhbuN/NNoAiYILb95zQrCdELq01qOdaob57gKzI8ow="
   },
   {
     "pname": "MQTTnet",
@@ -13,6 +33,26 @@
     "pname": "QRCoder",
     "version": "1.9.0",
     "hash": "sha256-VV9kfPLMXuedGumCPqVZy1Hnr2uPKqX69myxX1X9WeQ="
+  },
+  {
+    "pname": "SQLitePCLRaw.bundle_e_sqlite3",
+    "version": "2.1.13",
+    "hash": "sha256-iaIW+AWdCcq8tFq3WsLxgLczMjwn1Bz5qYHcX1tcbA8="
+  },
+  {
+    "pname": "SQLitePCLRaw.core",
+    "version": "2.1.13",
+    "hash": "sha256-2T1ferP4ZMR3IqLZAEjDGhqsdD4VPYe59KB1ie4vna8="
+  },
+  {
+    "pname": "SQLitePCLRaw.lib.e_sqlite3",
+    "version": "2.1.13",
+    "hash": "sha256-0H0TtHeRI8+lazNItQTVeiq2/BDHZPtuLJ14eYfjkgE="
+  },
+  {
+    "pname": "SQLitePCLRaw.provider.e_sqlite3",
+    "version": "2.1.13",
+    "hash": "sha256-UT7yul0BwU0egDLZ0sosiYXffsfTUfDkCRdHYRSsH5w="
   },
   {
     "pname": "System.Drawing.Common",
