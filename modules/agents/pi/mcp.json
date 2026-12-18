@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "deckcraft": {
+      "command": "deckcraft-cli",
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "~",
+        "--automation-write-root",
+        "~"
+      ],
+      "description": "DeckCraft presentations (headless, 25 tools). Home-wide automation roots."
+    },
+    "gridcraft": {
+      "command": "gridcraft-cli",
+      "args": ["mcp"],
+      "description": "GridCraft spreadsheets (headless in-process session, 22 tools)."
+    },
+    "pdfcraft": {
+      "command": "pdfcraft-cli",
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "~",
+        "--automation-write-root",
+        "~"
+      ],
+      "description": "PdfCraft PDFs (headless, --compact off so all tools are listed). Home-wide automation roots."
+    },
+    "rio-tinto-tennis": {
+      "url": "https://api.tennis.henriquesf.me/mcp",
+      "description": "Rio Tinto tennis (streamable HTTP MCP)."
+    },
+    "wordcraft": {
+      "command": "wordcraft-cli",
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "~",
+        "--automation-write-root",
+        "~"
+      ],
+      "description": "WordCraft documents (headless session in installed 0.19.1; skill's --headless flag is 0.21-only). Home-wide automation roots."
+    }
+  }
+}

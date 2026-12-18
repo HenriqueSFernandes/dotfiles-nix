@@ -1,5 +1,12 @@
 {
   "skills": {
+    "anicraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "df48bbffbbf7d868f638b22632cbde3b919255ad05c0238935ef89637998d47e",
+      "skillPath": "anicraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "animate": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "eee6b9f1c418da79897249e2d4b6dbd09f680a622605c646be66bc6a8a22e14a",
@@ -35,6 +42,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "artcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "38861c68b4c1b1988f87c8112371ada889779bba48d82443ed5c2ae0be906714",
+      "skillPath": "artcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "ask-emil": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "01d7a63e33d35a54022d48bc59b6b8eab297cf5d84c0024c450e6ae851968695",
@@ -56,6 +70,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "cadcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "765d124b8ab1a4841334f8e08c99a6edd5ff3600c369d38a17501194431e5a68",
+      "skillPath": "cadcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "choreograph": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "50d457e4709b74c70df4beef0ead0036875eac09faa68f68d4527569e7690a7c",
@@ -63,11 +84,53 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "craft-anything": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "f2ed3cb1c51eccf66be5ff1450ea51ff5b07fce68d53ec99592e78861068cf1f",
+      "skillPath": "craft-anything/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "deckcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "cb23192e9d6648ed134c9e0ff7dd7322b7018768cc3002157488a7ff4096e665",
+      "skillPath": "deckcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "designcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "233c7fced0000eae4e839b66a96f7f89aecabe782f398a0122ef8e19bec273be",
+      "skillPath": "designcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "effectcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "3325679e4aab74c32840df2323bca0bf899470bbb2ba103692f91c1a2c409555",
+      "skillPath": "effectcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "emil-design-eng": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "e66673cbf9a0bb6e215828f31f5e090a1e98ba61ae9bb69adfdaf1e4a3c0b859",
       "skillPath": "skills/emil-design-eng/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "figcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "b5af715e33f95e27abc95dbf2068e9e5cc0a89d1592af44e9667d2b17b863881",
+      "skillPath": "figcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "filmcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "df596c953739a8b5cb449537df9bb86231ffe7a019a7e222c08636bd63036cc3",
+      "skillPath": "filmcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
       "sourceType": "github"
     },
     "find-animation-opportunities": {
@@ -91,6 +154,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "gridcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "e18567a3363f020cecd2f2423ea0fc2df8b8c22f49a7e960d8d18007ee89a913",
+      "skillPath": "gridcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "improve-animations": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "c26c1da9a2ce23dace16505625bb836dcfff06efcc30c8f8d760d83459a99205",
@@ -112,11 +182,53 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "lightcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "6969cdd2f8e650c2d3d99801e09c71106f327b6dd119317ce173848fdad161e8",
+      "skillPath": "lightcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "mailcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "4bebcf2cad9fb2ba766c03beaef0b81f0e211c6d961b4eebb02dc79383ecb384",
+      "skillPath": "mailcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "materialcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "f2d21f3c125b26edc1022576c7036d51ee497dd5a99a9d1fd6566480de8a5a7b",
+      "skillPath": "materialcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
     "mobile-native": {
       "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
       "computedHash": "844f98aeb3c7a0163673eef0a9287c0493d370f1429a7a21ceb2ab7b5b8c886e",
       "skillPath": "skills/mobile-native/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "notecraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "8cd9e26d896ad653c2a3e7588404a6ecfa425a361f21f45746e6dcd80c7e267e",
+      "skillPath": "notecraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "pdfcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "cae56e477c87088ae8cc45dc63d3563a5d7f434b1c49f813f7f7802c947a77b8",
+      "skillPath": "pdfcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "photocraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "147627fb185001f4e4e92a0455c32b00c53bf80ab0a9fd53d650b72df8d9ecef",
+      "skillPath": "photocraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
       "sourceType": "github"
     },
     "pick-ui-library": {
@@ -145,6 +257,41 @@
       "computedHash": "a628de532893f251b83885136bff0655b3bf649952f0efb9aa2c95dd8bf26f15",
       "skillPath": "skills/review-animations/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "solidcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "fcfcef85d1ddfb9b6811e58d5e5d2afb53b3bfce4c44544268d2dc7a26704b8a",
+      "skillPath": "solidcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "soundcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "a6fbe2533db5fa530bc113321aa61ab3919d9b29e278212b0f999fae5d7cd6b8",
+      "skillPath": "soundcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "texturecraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "186446bc9e22ce18af66c4932cec9ec247a8318e1fdf93956f25d9482c57a8d8",
+      "skillPath": "texturecraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "vectorcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "2049168a133e347f600cc32281b3ff7277c62599a9a5e433be23a70ffadf97f9",
+      "skillPath": "vectorcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
+      "sourceType": "github"
+    },
+    "wordcraft": {
+      "commit": "4849d8c78cf70dee6097b17c2345358e67c097a0",
+      "computedHash": "73b10b1847f582b69ddab777c07c279e67a387f483561434e4d1674d6856dc98",
+      "skillPath": "wordcraft/SKILL.md",
+      "source": "midasmatterhorn/artcraft-skills",
       "sourceType": "github"
     },
     "write-swift": {

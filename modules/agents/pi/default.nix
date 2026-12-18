@@ -50,4 +50,11 @@ in
 
   # Theme comes from the "git:github.com/otahontas/pi-coding-agent-catppuccin"
   # package above; no local theme file needed.
+
+  # Global shared MCP config (~/.config/mcp/mcp.json, read by pi-mcp-adapter
+  # in every project). Secret-free stdio servers only: the ArtCraft apps
+  # installed in pkgs/gui.nix, driven headlessly via their *-cli binaries.
+  # Servers that need credentials (freecad/kino/figma) stay in the runtime
+  # ~/.pi/agent/mcp.json, which the adapter merges after this file.
+  home.file.".config/mcp/mcp.json".source = ./mcp.json;
 }
